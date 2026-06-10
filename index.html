@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo Conceptual UML</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Diseño del Modelo Conceptual bajo el Paradigma Orientado a Objetos</h1>
+    <p>Trabajo Académico</p>
+</header>
+
+<nav>
+    <a href="#uml">UML</a>
+    <a href="#diagramas">Diagramas</a>
+    <a href="#acceso">Control de Acceso</a>
+    <a href="#relaciones">Relaciones</a>
+    <a href="#case">CASE</a>
+</nav>
+
+<div class="contenedor">
+
+<section id="uml">
+    <h2>1. Introducción a UML</h2>
+
+    <img src="img/umlsi.avif" alt="UML">
+
+    <p>
+        UML (Unified Modeling Language) es un lenguaje gráfico utilizado para visualizar,
+        especificar, construir y documentar sistemas de software.
+    </p>
+
+    <h3>Ventajas de UML</h3>
+
+    <ul>
+        <li>Facilita la comunicación entre desarrolladores.</li>
+        <li>Permite documentar sistemas.</li>
+        <li>Ayuda a representar estructuras complejas.</li>
+        <li>Es un estándar internacional.</li>
+    </ul>
+
+</section>
+
+<section id="diagramas">
+
+    <h2>2. Diagramas de Clase</h2>
+
+    <img src="img/diagrama_clase.png" alt="Diagrama de Clase">
+
+    <p>
+        Los diagramas de clase muestran la estructura estática de un sistema.
+        Representan clases, atributos, métodos y relaciones.
+    </p>
+
+    <h3>Ejemplo de Clase</h3>
+
+    <div class="caja">
+        <p><strong>Persona</strong></p>
+        <hr>
+        <p>nombre</p>
+        <p>edad</p>
+        <hr>
+        <p>caminar()</p>
+        <p>hablar()</p>
+    </div>
+
+</section>
+
+<section id="acceso">
+
+    <h2>3. Control de Acceso</h2>
+
+    <p>
+        El control de acceso determina quién puede utilizar los atributos y métodos de una clase.
+    </p>
+
+    <table>
+        <tr>
+            <th>Símbolo</th>
+            <th>Tipo</th>
+            <th>Descripción</th>
+        </tr>
+
+        <tr>
+            <td>+</td>
+            <td>Público</td>
+            <td>Accesible desde cualquier clase.</td>
+        </tr>
+
+        <tr>
+            <td>-</td>
+            <td>Privado</td>
+            <td>Solo accesible dentro de la clase.</td>
+        </tr>
+
+        <tr>
+            <td>#</td>
+            <td>Protegido</td>
+            <td>Accesible por clases hijas.</td>
+        </tr>
+    </table>
+
+</section>
+
+<section id="relaciones">
+
+    <h2>4. Relaciones entre Clases</h2>
+
+    <h3>Asociación</h3>
+
+    <p>
+        Relación entre dos clases que interactúan entre sí.
+    </p>
+
+    <p><strong>Ejemplo:</strong> Cliente realiza Pedido.</p>
+
+    <h3>Herencia</h3>
+
+    <p>
+        Permite que una clase herede características de otra.
+    </p>
+
+    <p><strong>Ejemplo:</strong> Vehículo → Automóvil.</p>
+
+    <h3>Visibilidad en Relaciones de Herencia</h3>
+
+    <p>
+        Los miembros heredados pueden ser públicos, privados o protegidos.
+    </p>
+
+    <h3>Agregación</h3>
+
+    <p>
+        Es una relación donde un objeto contiene otros objetos,
+        pero estos pueden existir independientemente.
+    </p>
+
+    <p><strong>Ejemplo:</strong> Universidad y Estudiantes.</p>
+
+    <h3>Composición</h3>
+
+    <p>
+        Es una relación fuerte donde las partes dependen totalmente del objeto principal.
+    </p>
+
+    <p><strong>Ejemplo:</strong> Casa y Habitaciones.</p>
+
+</section>
+
+<section id="case">
+
+    <h2>5. Herramientas CASE</h2>
+
+    <img src="img/case.jpg" alt="CASE">
+
+    <p>
+        Las herramientas CASE ayudan a automatizar actividades durante el desarrollo de software.
+    </p>
+
+    <h3>Clasificación de Herramientas CASE</h3>
+
+    <table>
+
+        <tr>
+            <th>Tipo</th>
+            <th>Función</th>
+        </tr>
+
+        <tr>
+            <td>Upper CASE</td>
+            <td>Análisis y diseño.</td>
+        </tr>
+
+        <tr>
+            <td>Lower CASE</td>
+            <td>Implementación y pruebas.</td>
+        </tr>
+
+        <tr>
+            <td>Integrated CASE</td>
+            <td>Cubre todo el ciclo de desarrollo.</td>
+        </tr>
+
+    </table>
+
+</section>
+
+</div>
+
+<footer>
+    <p>Trabajo realizado por Diana Sosa - 2026</p>
+</footer>
+
+</body>
+</html>
